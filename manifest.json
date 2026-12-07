@@ -1,0 +1,21 @@
+{
+  "id": "./index.html",
+  "name": "PediaLearn Pro",
+  "short_name": "PediaLearn",
+  "description": "Application complète de pédiatrie bilingue FR/EN (100 cours actualisés 2026 en 12 branches, Franco-Saxon vs Anglo-Saxon, lecteur audio, courbes OMS, calculateurs cliniques et pharmacie Vidal)",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF7F2",
+  "theme_color": "#0284c7",
+  "categories": ["medical", "education"],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
